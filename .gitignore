@@ -1,0 +1,84 @@
+# =========================
+# OS / Editor crap
+# =========================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.log
+
+# =========================
+# Environment files
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Node / Backend
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+dist/
+build/
+coverage/
+
+# SQLite DB (local dev only)
+*.db
+*.sqlite
+*.sqlite3
+
+# Prisma / ORM generated
+prisma/migrations/
+
+# =========================
+# Expo / React Native
+# =========================
+.expo/
+.expo-shared/
+web-build/
+android/
+ios/
+
+# Metro / React Native cache
+.metro-cache/
+.haste/
+.react-native/
+
+# Expo env
+.expo-env*
+
+# =========================
+# TypeScript
+# =========================
+*.tsbuildinfo
+
+# =========================
+# Testing
+# =========================
+coverage/
+playwright-report/
+test-results/
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+temp/
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# Misc
+# =========================
+.cache/
+.parcel-cache/
