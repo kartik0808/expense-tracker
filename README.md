@@ -8,16 +8,8 @@ Instead of asking users to enter amount, category, merchant, date, math, duniya 
 
 The system uses AI to extract structured expense data in real time.
 
-No bakchodi. Just type and move on.
-
-Built by: [YOUR NAME]
-GitHub: [YOUR GITHUB]
-Time to build: [X hours] (with AI assistance, obviously)
-
-🎥 Demo
-
-📹 Screen Recording:
-[Link to demo video]
+Built by: Kartik Rana
+Time to build: 1hr 40mins (with AI assistance, obviously)
 
 🧠 Why This Exists
 
@@ -35,38 +27,25 @@ The goal is zero friction expense logging using AI + backend validation.
 
 Mobile
 
-React Native
-
-Expo
-
-TypeScript
-
-Backend
-
-Node.js
-
-Express
-
-TypeScript
-
-Database
-
-SQLite (simple, local, no drama)
-
-AI
+- React Native
+- Expo
+- TypeScript
+- Backend
+- Node.js
+- Express
+- TypeScript
+- Database
+- SQLite (simple, local, no drama)
+- AI
 
 Gemini / OpenAI / Groq (pluggable)
 
 🚀 Setup Instructions
-Prerequisites
-
-Node.js 18+
-
-npm or yarn
-
-Expo CLI
-
-AI service API key (Gemini / OpenAI / Groq)
+ - Prerequisites
+ - Node.js 18+
+ - npm or yarn
+ - Expo CLI
+ - AI service API key (Gemini / OpenAI / Groq)
 
 Backend Setup
 cd backend
@@ -82,25 +61,6 @@ Mobile App Setup
 cd mobile
 npm install
 npm start
-
-
-Scan the QR using Expo Go on your phone.
-
-📁 Project Structure
-ai-expense-tracker/
-├── backend/
-│   ├── src/
-│   │   ├── routes/        # API routes
-│   │   ├── services/      # AI + business logic
-│   │   ├── validators/   # Schema & sanity checks
-│   │   └── index.ts
-│   └── prisma/sqlite.db
-│
-├── mobile/
-│   ├── screens/           # App screens
-│   ├── components/        # Reusable UI
-│   ├── services/          # API calls
-│   └── App.tsx
 
 
 Clean separation:
@@ -136,14 +96,6 @@ The prompt forces deterministic output, prevents AI hallucination, and keeps val
 
 AI suggests. Backend decides.
 
-⏱️ Time Breakdown
-Task	Time
-Project setup	X min
-Backend APIs	X min
-AI integration	X min
-Mobile app	X min
-Testing & polish	X min
-Total	X hours
 🔮 What I’d Add With More Time
 
  Receipt image upload + OCR
@@ -158,9 +110,8 @@ Total	X hours
 
 🧰 AI Tools Used
 
-ChatGPT – architecture, prompt design, edge cases
-
-Gemini / OpenAI / Groq – real-time expense parsing
+- ChatGPT – architecture, prompt design, edge cases
+- Groq – real-time expense parsing
 
 Most useful prompt:
 
